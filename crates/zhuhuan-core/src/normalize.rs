@@ -13,6 +13,7 @@ static TW2S_VARIANTS_GZ: &[u8] = include_bytes!("../assets/tw2s_variants.tsv.gz"
 
 pub struct PhraseReplacer {
     map: HashMap<String, String>,
+    prefixes: HashSet<String>,
     max_len: usize,
 }
 
@@ -22,6 +23,7 @@ impl PhraseReplacer {
         let mut raw = String::new();
         decoder.read_to_string(&mut raw).expect("decode phrase gz");
         let mut map = HashMap::new();
+        let mut prefixes = HashSet::new();
         let mut max_len = 1usize;
         for line in raw.lines() {
             let mut parts = line.split('\t');
@@ -31,11 +33,126 @@ impl PhraseReplacer {
                     if clen > max_len {
                         max_len = clen;
                     }
+                    let mut byte_idx = 0usize;
+                    for ch in k.chars() {
+                        byte_idx += ch.len_utf8();
+                        if byte_idx < k.len() {
+                            prefixes.insert(k[..byte_idx].to_string());
+                        }
+                    }
                     map.insert(k.to_string(), v.to_string());
                 }
             }
         }
-        Self { map, max_len }
+        Self {
+            map,
+            prefixes,
+            max_len,
+        }
+    }
+
+    /// Segmentation-aware phrase replacement: segments each contiguous CJK run via
+    /// DAG Viterbi using both the embedded Simplified Chinese dictionary and the phrase table,
+    /// then replaces only whole segmented tokens so phrases never slice across word
+    /// or idiom boundaries (e.g. "海內存知己" stays intact instead of "海記憶體知己").
+    pub fn replace_segmented_tw2s(&self, input: &str) -> String {
+        let dict = crate::dict::PrefixDict::global();
+        let chars: Vec<char> = input.chars().collect();
+        let total = chars.len();
+        let mut out = String::with_capacity(input.len());
+        let mut idx = 0usize;
+
+        while idx < total {
+            if !is_cjk(chars[idx]) {
+                out.push(chars[idx]);
+                idx += 1;
+                continue;
+            }
+            let run_start = idx;
+            while idx < total && is_cjk(chars[idx]) {
+                idx += 1;
+            }
+            let run = &chars[run_start..idx];
+            let n = run.len();
+            let mut dp = vec![f64::NEG_INFINITY; n + 1];
+            let mut route = vec![0usize; n];
+            dp[n] = 0.0;
+
+            let mut sub = String::new();
+            let mut folded = String::new();
+            const PHRASE_PRIOR_FREQ: f64 = 200.0;
+
+            for i in (0..n).rev() {
+                sub.clear();
+                folded.clear();
+                sub.push(run[i]);
+                folded.push(t2s_char(run[i]));
+
+                let single_freq = dict
+                    .get(&sub)
+                    .or_else(|| dict.get(&folded))
+                    .filter(|&f| f > 0)
+                    .unwrap_or(1) as f64;
+                let mut best_score = single_freq.ln() - dict.log_total + dp[i + 1];
+                let mut best_end = i + 1;
+
+                for j in (i + 2)..=n {
+                    let ch = run[j - 1];
+                    sub.push(ch);
+                    folded.push(t2s_char(ch));
+
+                    let d_raw = dict.get(&sub);
+                    let d_fold = if d_raw.is_none() {
+                        dict.get(&folded)
+                    } else {
+                        None
+                    };
+                    let in_dict_prefix = d_raw.is_some() || d_fold.is_some();
+                    let dict_freq = d_raw.or(d_fold).unwrap_or(0);
+
+                    let phrase_hit = self.map.contains_key(&sub);
+                    let in_phrase_prefix = phrase_hit || self.prefixes.contains(&sub);
+
+                    if !in_dict_prefix && !in_phrase_prefix {
+                        break;
+                    }
+
+                    let edge_freq = if dict_freq > 0 && phrase_hit {
+                        (dict_freq as f64).max(PHRASE_PRIOR_FREQ)
+                    } else if dict_freq > 0 {
+                        dict_freq as f64
+                    } else if phrase_hit {
+                        PHRASE_PRIOR_FREQ
+                    } else {
+                        continue;
+                    };
+
+                    let score = edge_freq.ln() - dict.log_total + dp[j];
+                    if score > best_score {
+                        best_score = score;
+                        best_end = j;
+                    }
+                }
+                dp[i] = best_score;
+                route[i] = best_end;
+            }
+
+            let mut p = 0usize;
+            while p < n {
+                let end = route[p].max(p + 1);
+                sub.clear();
+                for &c in &run[p..end] {
+                    sub.push(c);
+                }
+                if let Some(rep) = self.map.get(&sub) {
+                    out.push_str(rep);
+                } else {
+                    out.push_str(&sub);
+                }
+                p = end;
+            }
+        }
+        out
     }
 
     pub fn replace_longest(&self, input: &str) -> String {
@@ -158,7 +275,7 @@ pub fn t2s_str(input: &str) -> String {
 pub fn tw2s_str(input: &str) -> String {
     let vmap = tw2s_variants_map();
     let step1: String = input.chars().map(|c| *vmap.get(&c).unwrap_or(&c)).collect();
-    let step2 = tw2s_phrases().replace_longest(&step1);
+    let step2 = tw2s_phrases().replace_segmented_tw2s(&step1);
     t2s_str(&step2)
 }
 
@@ -330,4 +447,22 @@ pub fn stopwords() -> &'static HashSet<&'static str> {
 
 pub fn is_stopword(word: &str) -> bool {
     stopwords().contains(word)
+}
+
+#[cfg(test)]
+mod seg_tw2s_tests {
+    use super::*;
+
+    #[test]
+    fn segmentation_aware_tw2s_preserves_word_boundaries() {
+        assert_eq!(tw2s_str("海內存知己，天涯若比鄰"), "海内存知己，天涯若比邻");
+        assert_eq!(tw2s_str("國內存在不少問題"), "国内存在不少问题");
+        assert_eq!(
+            tw2s_str("軟體資料庫記憶體伺服器網路資訊"),
+            "软件数据库内存服务器网络信息"
+        );
+        assert_eq!(tw2s_str("伺服器記憶體不足"), "服务器内存不足");
+        let periph = tw2s_str("雷射印表機與隨身碟");
+        assert!(periph.contains("激光打印机"), "got: {periph}");
+    }
 }
