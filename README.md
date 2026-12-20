@@ -1,5 +1,7 @@
 # zhuhuan（朱䴉）
 
+![朱䴉 zhuhuan Hero](assets/zhuhuan-hero.jpg)
+
 Pure-Rust Simplified Chinese tokenizer, zero-OpenCC segmentation-aware Traditional-to-Simplified & Taiwan-to-Mainland converter (Unicode 18.0.0 Unihan + corpus-driven), native PostgreSQL 19 GIN `tsvector`/`tsquery` bridge, and Okapi BM25 / BM25F search engine.
 
 Designed as the Simplified Chinese counterpart to [huamei（台灣畫眉）](https://github.com/bunko666-cloud/huamei) so each Chinese writing standard keeps its own clean, high-accuracy corpus without cross-variant dilution.
@@ -31,3 +33,9 @@ Dual-licensed under MIT or Apache-2.0. See `THIRD_PARTY_NOTICES.md` for `jieba` 
 ### What's New in v0.2.1
 
 - v0.2.1: expanded to 591 audited pure-lexical Cross-Strait pairs across 13 professional domains (575 TW2S entries, including 77 historical transliteration alignments), verified 32/32 exact round-trip with huamei on PG 19.0.
+
+## Sibling Project: huamei（台灣畫眉）
+
+![台灣畫眉 huamei 與朱䴉 zhuhuan 同枝合唱](assets/huamei-zhuhuan-duet-hero.jpg)
+
+`zhuhuan` focuses on pure Simplified Chinese corpora; its Taiwan Traditional Chinese mirror [huamei（台灣畫眉）](https://github.com/bunko666-cloud/huamei) shares the exact same 22-function `IMMUTABLE` / `PARALLEL SAFE` architecture and 591-pair 13-domain Cross-Strait lexicon, verified 32/32 exact round-trip on live PostgreSQL 19.0.
