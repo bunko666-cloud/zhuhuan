@@ -238,7 +238,7 @@ pub fn t2s_char(ch: char) -> char {
     *t2s_map().get(&ch).unwrap_or(&ch)
 }
 
-/// Phrase-aware Traditional Chinese -> Simplified Chinese (OpenCC TSPhrases + TSCharacters).
+/// Corpus-driven Traditional Chinese -> Simplified Chinese (Unicode 18.0.0 Unihan + sc_dict disambiguation).
 pub fn t2s_str(input: &str) -> String {
     let phrases = ts_phrases();
     let cmap = t2s_map();
@@ -454,15 +454,26 @@ mod seg_tw2s_tests {
     use super::*;
 
     #[test]
-    fn segmentation_aware_tw2s_preserves_word_boundaries() {
+    fn zero_opencc_segmentation_aware_tw2s_regression_suite() {
         assert_eq!(tw2s_str("海內存知己，天涯若比鄰"), "海内存知己，天涯若比邻");
         assert_eq!(tw2s_str("國內存在不少問題"), "国内存在不少问题");
+        assert_eq!(tw2s_str("伺服器記憶體不足"), "服务器内存不足");
         assert_eq!(
             tw2s_str("軟體資料庫記憶體伺服器網路資訊"),
             "软件数据库内存服务器网络信息"
         );
-        assert_eq!(tw2s_str("伺服器記憶體不足"), "服务器内存不足");
-        let periph = tw2s_str("雷射印表機與隨身碟");
-        assert!(periph.contains("激光打印机"), "got: {periph}");
+        assert_eq!(
+            tw2s_str("雷射印表機與隨身碟與滑鼠"),
+            "激光打印机与优盘与鼠标"
+        );
+        assert_eq!(
+            tw2s_str("記憶體洩漏與分散式叢集負載平衡"),
+            "内存泄漏与分布式集群负载均衡"
+        );
+        assert_eq!(
+            tw2s_str("人工智慧與全文檢索資料庫調校"),
+            "人工智能与全文检索数据库调优"
+        );
+        assert_eq!(tw2s_str("捷運公車計程車與腳踏車"), "地铁公交车出租车与自行车");
     }
 }

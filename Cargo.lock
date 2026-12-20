@@ -2262,7 +2262,7 @@ dependencies = [
 
 [[package]]
 name = "zhuhuan"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "pgrx",
  "pgrx-tests",
@@ -2272,7 +2272,7 @@ dependencies = [
 
 [[package]]
 name = "zhuhuan-cli"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "clap",
  "serde",
@@ -2282,7 +2282,7 @@ dependencies = [
 
 [[package]]
 name = "zhuhuan-core"
-version = "0.1.1"
+version = "0.2.0"
 dependencies = [
  "flate2",
  "serde",
