@@ -1,0 +1,5 @@
+comment = 'zhuhuan: pure-Rust Simplified Chinese (Mainland China) tokenizer, GIN tsvector bridge, and Okapi BM25 search'
+default_version = '@CARGO_VERSION@'
+module_pathname = '$libdir/zhuhuan'
+relocatable = false
+superuser = false

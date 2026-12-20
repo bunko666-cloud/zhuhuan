@@ -1,0 +1,16 @@
+[package]
+name = "zhuhuan-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Standalone pure-Rust Simplified Chinese tokenizer and Okapi BM25 search CLI (bit-identical to zhuhuan PG extension)"
+
+[[bin]]
+name = "zhuhuan"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+zhuhuan-core = { path = "../zhuhuan-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

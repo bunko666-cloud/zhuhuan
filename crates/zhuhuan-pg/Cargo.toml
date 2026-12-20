@@ -1,0 +1,26 @@
+[package]
+name = "zhuhuan"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Crested Ibis (zhuhuan) — PostgreSQL 19 pure-Rust Simplified Chinese tokenizer, GIN tsvector bridge, and Okapi BM25 search extension"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[[bin]]
+name = "pgrx_embed_zhuhuan"
+path = "./src/bin/pgrx_embed.rs"
+
+[features]
+default = ["pg19"]
+pg19 = ["pgrx/pg19", "pgrx-tests/pg19"]
+pg_test = []
+
+[dependencies]
+zhuhuan-core = { path = "../zhuhuan-core" }
+pgrx = "=0.19.5"
+serde_json = "1"
+
+[dev-dependencies]
+pgrx-tests = "=0.19.5"
