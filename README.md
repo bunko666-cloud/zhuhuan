@@ -27,3 +27,7 @@ Designed as the Simplified Chinese counterpart to [huamei（台灣畫眉）](htt
 ## License
 
 Dual-licensed under MIT or Apache-2.0. See `THIRD_PARTY_NOTICES.md` for `jieba` (MIT), `THUOCL` (MIT), and Unicode Consortium Unihan 18.0.0 (Unicode License v3) attributions.
+
+### What's New in v0.2.1
+
+- v0.2.1: expanded to 591 audited pure-lexical Cross-Strait pairs across 13 professional domains (575 TW2S entries, including 77 historical transliteration alignments), verified 32/32 exact round-trip with huamei on PG 19.0.

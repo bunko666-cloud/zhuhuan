@@ -1,143 +1,592 @@
-tw_term	sc_term	mode
-記憶體	内存	both
-記憶體洩漏	内存泄漏	both
-記憶體模組	内存条	both
-資料庫	数据库	both
-關聯式資料庫	关系型数据库	both
-資料表	数据表	both
-資料結構	数据结构	both
-資料中心	数据中心	both
-軟體	软件	both
-硬體	硬件	both
-韌體	固件	both
-惡意軟體	恶意软件	both
-中介軟體	中间件	both
-伺服器	服务器	both
-伺服器端	服务端	both
-雲端伺服器	云服务器	both
-用戶端	客户端	both
-網路	网络	both
-網域名稱	域名	both
-資訊	信息	both
-資訊安全	信息安全	both
-人工智慧	人工智能	both
-演算法	算法	both
-作業系統	操作系统	both
-檔案系統	文件系统	both
-資料夾	文件夹	both
-設定檔	配置文件	both
-映像檔	镜像	both
-壓縮檔	压缩包	both
-安裝套件	安装包	both
-套件	软件包	both
-擴充套件	扩展	tw2s
-外掛	插件	both
-瀏覽器	浏览器	both
-搜尋引擎	搜索引擎	both
-超連結	超链接	both
-連結	链接	both
-介面	界面	both
-預設	默认	both
-快取	缓存	both
-執行緒	线程	both
-行程	进程	s2tw
-非同步	异步	both
-平行查詢	并行查询	both
-併發	并发	both
-分散式	分布式	both
-叢集	集群	both
-負載平衡	负载均衡	both
-災難復原	容灾	both
-維運	运维	both
-效能	性能	both
-調校	调优	both
-計畫	计划	both
-儲存	存储	both
-相容性	兼容性	both
-壓力測試	压测	both
-灰階發布	灰度发布	both
-查詢最佳化	查询优化	both
-預存程序	存储过程	both
-觸發程序	触发器	both
-檢視表	视图	both
-欄位	字段	both
-程式碼	代码	both
-原始碼	源代码	both
-函式	函数	both
-陣列	数组	both
-物件導向	面向对象	both
-遞迴	递归	both
-除錯	调试	both
-封包	数据包	both
-雲端運算	云计算	both
-雲端硬碟	网盘	both
-線上	在线	both
-離線	离线	both
-部落格	博客	both
-影片	视频	both
-音訊	音频	both
-螢幕錄影	录屏	both
-貼文	帖子	both
-簡訊	短信	both
-試算表	电子表格	both
-簡報	演示文稿	both
-數位	数字	s2tw
-硬碟	硬盘	both
-固態硬碟	固态硬盘	both
-光碟	光盘	both
-隨身碟	优盘	both
-隨身碟	U盘	s2tw
-滑鼠	鼠标	both
-印表機	打印机	both
-雷射印表機	激光打印机	both
-掃描器	扫描仪	both
-螢幕	屏幕	both
-觸控螢幕	触屏	both
-顯示卡	显卡	both
-主機板	主板	both
-晶片	芯片	both
-寬頻	宽带	both
-頻寬	带宽	both
-駭客	黑客	both
-基地台	基站	both
-行動電源	充电宝	both
-行動電話	移动电话	both
-智慧型手機	智能手机	both
-筆記型電腦	笔记本电脑	both
-筆電	笔记本电脑	tw2s
-電腦	计算机	s2tw
-電腦	微机	s2tw
-列印	打印	both
-影印	复印	both
-雷射	激光	both
-奈米	纳米	both
-矽谷	硅谷	both
-品質	质量	both
-專案	项目	both
-特休	年假	both
-資遣	裁员	both
-著作權	版权	both
-罰鍰	罚款	both
-勞基法	劳动法	both
-個資法	个人信息保护法	both
-健保	医保	both
-護理師	护士	both
-捷運	地铁	both
-公車	公交车	both
-計程車	出租车	both
-腳踏車	自行车	both
-機車	摩托车	both
-悠遊卡	公交卡	both
-超商	便利店	both
-便當	盒饭	both
-飯店	酒店	both
-泡麵	方便面	both
-鳳梨	菠萝	both
-馬鈴薯	土豆	both
-番茄	西红柿	both
-花椰菜	西兰花	both
-優格	酸奶	both
-紐西蘭	新西兰	both
-澳洲	澳大利亚	both
-義大利	意大利	both
-沙烏地阿拉伯	沙特阿拉伯	both
+domain	tw_term	sc_term	mode
+software_engineering	軟體	软件	both
+software_engineering	硬體	硬件	both
+software_engineering	韌體	固件	both
+software_engineering	中介軟體	中间件	both
+software_engineering	作業系統	操作系统	both
+software_engineering	記憶體	内存	both
+software_engineering	記憶體洩漏	内存泄漏	both
+software_engineering	記憶體管理	内存管理	both
+software_engineering	虛擬記憶體	虚拟内存	both
+software_engineering	快取	缓存	both
+software_engineering	快取記憶體	高速缓存	both
+software_engineering	程式	程序	both
+software_engineering	應用程式	应用程序	both
+software_engineering	驅動程式	驱动程序	both
+software_engineering	子程式	子程序	both
+software_engineering	程式碼	代码	both
+software_engineering	原始碼	源代码	both
+software_engineering	原始碼	源码	s2tw
+software_engineering	開放原始碼	开源	both
+software_engineering	直譯器	解释器	both
+software_engineering	組譯器	汇编器	both
+software_engineering	組合語言	汇编语言	both
+software_engineering	程式語言	编程语言	both
+software_engineering	演算法	算法	both
+software_engineering	資料結構	数据结构	both
+software_engineering	物件導向	面向对象	both
+software_engineering	函式	函数	both
+software_engineering	函式庫	函数库	both
+software_engineering	程式庫	代码库	both
+software_engineering	介面	接口	both
+software_engineering	應用程式介面	应用程序接口	both
+software_engineering	執行緒	线程	both
+software_engineering	多執行緒	多线程	both
+software_engineering	執行緒池	线程池	both
+software_engineering	行程	进程	s2tw
+software_engineering	非同步	异步	both
+software_engineering	並行運算	并行计算	both
+software_engineering	並發控制	并发控制	both
+software_engineering	死結	死锁	both
+software_engineering	陣列	数组	both
+software_engineering	雜湊	哈希	both
+software_engineering	雜湊表	哈希表	both
+software_engineering	雜湊值	哈希值	both
+software_engineering	佇列	队列	both
+software_engineering	堆疊	堆栈	both
+software_engineering	鏈結串列	链表	both
+software_engineering	二元樹	二叉树	both
+software_engineering	指標	指针	both
+software_engineering	空指標	空指针	both
+software_engineering	字串	字符串	both
+software_engineering	字元	字符	both
+software_engineering	字元集	字符集	both
+software_engineering	字元編碼	字符编码	both
+software_engineering	位元	比特	both
+software_engineering	位元組	字节	both
+software_engineering	布林值	布尔值	both
+software_engineering	變數	变量	both
+software_engineering	常數	常量	both
+software_engineering	環境變數	环境变量	both
+software_engineering	遞迴	递归	both
+software_engineering	迴圈	循环	both
+software_engineering	例外處理	异常处理	both
+software_engineering	除錯	调试	both
+software_engineering	除錯器	调试器	both
+software_engineering	中斷點	断点	both
+software_engineering	建置	构建	both
+software_engineering	套件	软件包	both
+software_engineering	套件管理	包管理	both
+software_engineering	相依性	依赖项	both
+software_engineering	相依套件	依赖包	both
+software_engineering	正規表示式	正则表达式	both
+software_engineering	命令列	命令行	both
+software_engineering	終端機	终端	s2tw
+software_engineering	指令碼	脚本	both
+software_engineering	批次檔	批处理文件	both
+software_engineering	執行檔	可执行文件	both
+software_engineering	設定檔	配置文件	both
+software_engineering	設定	配置	both
+software_engineering	預設	默认	both
+software_engineering	預設值	默认值	both
+software_engineering	檔案	文件	both
+software_engineering	資料夾	文件夹	both
+software_engineering	檔案系統	文件系统	both
+software_engineering	日誌檔	日志文件	both
+software_engineering	記錄檔	日志文件	tw2s
+software_engineering	沙盒	沙箱	both
+software_engineering	相容	兼容	both
+software_engineering	相容性	兼容性	both
+software_engineering	最佳化	优化	both
+software_engineering	調校	调优	both
+software_engineering	效能	性能	both
+software_engineering	系統呼叫	系统调用	both
+software_engineering	回呼函式	回调函数	both
+software_engineering	非同步呼叫	异步调用	both
+software_engineering	遠端程序呼叫	远程过程调用	both
+software_engineering	多型	多态	both
+software_engineering	類別庫	类库	both
+software_engineering	執行個體	实例	both
+software_engineering	程式碼審查	代码审查	both
+software_engineering	持續整合	持续集成	both
+software_engineering	整合測試	集成测试	both
+software_engineering	使用者	用户	both
+software_engineering	支援	支持	both
+software_engineering	專案	项目	both
+software_engineering	計畫	计划	both
+software_engineering	儲存	存储	both
+software_engineering	資訊	信息	both
+software_engineering	資料	数据	both
+database_data	資料庫	数据库	both
+database_data	關聯式資料庫	关系型数据库	both
+database_data	非關聯式資料庫	非关系型数据库	both
+database_data	分散式資料庫	分布式数据库	both
+database_data	時序資料庫	时序数据库	both
+database_data	向量資料庫	向量数据库	both
+database_data	圖形資料庫	图数据库	both
+database_data	資料表	数据表	both
+database_data	欄位	字段	both
+database_data	檢視表	视图	both
+database_data	實體化檢視表	物化视图	both
+database_data	預存程序	存储过程	both
+database_data	觸發程序	触发器	both
+database_data	交易隔離等級	事务隔离级别	both
+database_data	資料庫交易	数据库事务	both
+database_data	連線池	连接池	both
+database_data	查詢最佳化	查询优化	both
+database_data	執行計畫	执行计划	both
+database_data	時間點還原	时间点恢复	both
+database_data	資料備份	数据备份	both
+database_data	資料還原	数据恢复	both
+database_data	資料遷移	数据迁移	both
+database_data	資料倉儲	数据仓库	both
+database_data	資料湖	数据湖	both
+database_data	資料湖倉	湖仓一体	both
+database_data	資料管線	数据管道	both
+database_data	資料治理	数据治理	both
+database_data	資料清洗	数据清洗	both
+database_data	資料探勘	数据挖掘	both
+database_data	資料視覺化	数据可视化	both
+database_data	資料科學	数据科学	both
+database_data	資料分析	数据分析	both
+database_data	巨量資料	大数据	tw2s
+database_data	中繼資料	元数据	both
+database_data	主檔資料	主数据	both
+database_data	結構化資料	结构化数据	both
+database_data	非結構化資料	非结构化数据	both
+database_data	串流處理	流处理	both
+database_data	批次處理	批处理	both
+database_data	寫前日誌	预写日志	both
+database_data	資料表空間	表空间	both
+database_data	複合索引	联合索引	both
+cloud_devops_network	伺服器	服务器	both
+cloud_devops_network	雲端伺服器	云服务器	both
+cloud_devops_network	雲端運算	云计算	both
+cloud_devops_network	雲端原生	云原生	both
+cloud_devops_network	雲端硬碟	网盘	both
+cloud_devops_network	邊緣運算	边缘计算	both
+cloud_devops_network	無伺服器	无服务器	both
+cloud_devops_network	分散式	分布式	both
+cloud_devops_network	分散式系統	分布式系统	both
+cloud_devops_network	叢集	集群	both
+cloud_devops_network	負載平衡	负载均衡	both
+cloud_devops_network	負載平衡器	负载均衡器	both
+cloud_devops_network	高可用性	高可用	both
+cloud_devops_network	自動擴展	弹性伸缩	both
+cloud_devops_network	災難復原	容灾	both
+cloud_devops_network	異地備援	异地容灾	both
+cloud_devops_network	訊息佇列	消息队列	both
+cloud_devops_network	閘道器	网关	both
+cloud_devops_network	維運	运维	both
+cloud_devops_network	維運團隊	运维团队	both
+cloud_devops_network	分散式追蹤	链路追踪	both
+cloud_devops_network	基礎設施即程式碼	基础设施即代码	both
+cloud_devops_network	網路	网络	both
+cloud_devops_network	網際網路	互联网	both
+cloud_devops_network	行動網路	移动网络	both
+cloud_devops_network	無線網路	无线网络	both
+cloud_devops_network	區域網路	局域网	both
+cloud_devops_network	廣域網路	广域网	both
+cloud_devops_network	虛擬私人網路	虚拟专用网	both
+cloud_devops_network	寬頻	宽带	both
+cloud_devops_network	頻寬	带宽	both
+cloud_devops_network	封包	数据包	both
+cloud_devops_network	協定	协议	both
+cloud_devops_network	通訊協定	通信协议	both
+cloud_devops_network	網域名稱	域名	both
+cloud_devops_network	連結	链接	both
+cloud_devops_network	超連結	超链接	both
+cloud_devops_network	搜尋引擎	搜索引擎	both
+cloud_devops_network	線上	在线	both
+cloud_devops_network	資訊安全	信息安全	both
+cloud_devops_network	網路安全	网络安全	both
+cloud_devops_network	資安	网安	both
+cloud_devops_network	駭客	黑客	both
+cloud_devops_network	惡意軟體	恶意软件	both
+cloud_devops_network	勒索軟體	勒索软件	both
+cloud_devops_network	木馬程式	木马程序	both
+cloud_devops_network	阻斷服務攻擊	拒绝服务攻击	both
+cloud_devops_network	分散式阻斷服務	分布式拒绝服务	both
+cloud_devops_network	弱點掃描	漏洞扫描	both
+cloud_devops_network	身分驗證	身份认证	both
+cloud_devops_network	雙重驗證	双重认证	both
+cloud_devops_network	多因素驗證	多因素认证	both
+cloud_devops_network	單一登入	单点登录	both
+cloud_devops_network	權杖	令牌	both
+cloud_devops_network	數位憑證	数字证书	both
+cloud_devops_network	數位簽章	数字签名	both
+cloud_devops_network	金鑰	密钥	both
+cloud_devops_network	金鑰管理	密钥管理	both
+cloud_devops_network	資料外洩	数据泄露	both
+cloud_devops_network	去識別化	脱敏	both
+cloud_devops_network	資料去識別化	数据脱敏	both
+cloud_devops_network	資料遮罩	数据掩码	both
+ai_ml	人工智慧	人工智能	both
+ai_ml	生成式人工智慧	生成式人工智能	both
+ai_ml	通用人工智慧	通用人工智能	both
+ai_ml	類神經網路	神经网络	both
+ai_ml	卷積神經網路	卷积神经网络	both
+ai_ml	循環神經網路	循环神经网络	both
+ai_ml	大型語言模型	大语言模型	both
+ai_ml	語意搜尋	语义搜索	both
+ai_ml	語意分析	语义分析	both
+ai_ml	電腦視覺	计算机视觉	both
+ai_ml	語音辨識	语音识别	both
+ai_ml	影像辨識	图像识别	both
+ai_ml	人臉辨識	人脸识别	both
+ai_ml	物件偵測	目标检测	both
+ai_ml	語意分割	语义分割	both
+ai_ml	光學字元辨識	光学字符识别	both
+ai_ml	推論	推理	s2tw
+ai_ml	模型推論	模型推理	both
+ai_ml	正規化	正则化	both
+ai_ml	損失函式	损失函数	both
+ai_ml	激活函式	激活函数	both
+ai_ml	目標函式	目标函数	both
+ai_ml	監督式學習	监督学习	both
+ai_ml	非監督式學習	无监督学习	both
+ai_ml	自監督式學習	自监督学习	both
+ai_ml	智慧代理人	智能体	both
+ai_ml	分群	聚类	both
+semiconductor_hardware	積體電路	集成电路	both
+semiconductor_hardware	晶片	芯片	both
+semiconductor_hardware	繪圖處理器	图形处理器	both
+semiconductor_hardware	系統單晶片	片上系统	both
+semiconductor_hardware	特殊應用積體電路	专用集成电路	both
+semiconductor_hardware	現場可程式邏輯閘陣列	现场可编程门阵列	both
+semiconductor_hardware	微影機	光刻机	both
+semiconductor_hardware	極紫外光微影	极紫外光刻	both
+semiconductor_hardware	光阻	光刻胶	both
+semiconductor_hardware	蝕刻	刻蚀	both
+semiconductor_hardware	化學機械研磨	化学机械抛光	both
+semiconductor_hardware	電晶體	晶体管	both
+semiconductor_hardware	場效電晶體	场效应管	both
+semiconductor_hardware	動態隨機存取記憶體	动态随机存取存储器	both
+semiconductor_hardware	快閃記憶體	闪存	both
+semiconductor_hardware	無塵室	洁净室	both
+semiconductor_hardware	矽智財	硅知识产权	both
+semiconductor_hardware	矽谷	硅谷	both
+semiconductor_hardware	奈米	纳米	both
+semiconductor_hardware	硬碟	硬盘	both
+semiconductor_hardware	固態硬碟	固态硬盘	both
+semiconductor_hardware	光碟	光盘	both
+semiconductor_hardware	隨身碟	优盘	both
+semiconductor_hardware	隨身碟	U盘	s2tw
+semiconductor_hardware	記憶卡	存储卡	both
+semiconductor_hardware	滑鼠	鼠标	both
+semiconductor_hardware	印表機	打印机	both
+semiconductor_hardware	雷射印表機	激光打印机	both
+semiconductor_hardware	噴墨印表機	喷墨打印机	both
+semiconductor_hardware	掃描器	扫描仪	both
+semiconductor_hardware	螢幕	屏幕	both
+semiconductor_hardware	觸控螢幕	触屏	both
+semiconductor_hardware	顯示卡	显卡	both
+semiconductor_hardware	主機板	主板	both
+semiconductor_hardware	音效卡	声卡	both
+semiconductor_hardware	網路卡	网卡	both
+semiconductor_hardware	電源供應器	电源适配器	both
+semiconductor_hardware	機殼	机箱	both
+semiconductor_hardware	匯流排	总线	both
+semiconductor_hardware	連接埠	端口	both
+semiconductor_hardware	序列埠	串口	both
+semiconductor_hardware	並列埠	并口	both
+semiconductor_hardware	雷射	激光	both
+semiconductor_hardware	發光二極體	发光二极管	both
+semiconductor_hardware	感測器	传感器	both
+semiconductor_hardware	致動器	执行器	both
+semiconductor_hardware	基地台	基站	both
+semiconductor_hardware	行動電源	充电宝	both
+semiconductor_hardware	行動電話	移动电话	both
+semiconductor_hardware	智慧型手機	智能手机	both
+semiconductor_hardware	筆記型電腦	笔记本电脑	both
+semiconductor_hardware	筆電	笔记本电脑	tw2s
+semiconductor_hardware	桌上型電腦	台式机	both
+semiconductor_hardware	電腦	计算机	s2tw
+semiconductor_hardware	電腦	微机	s2tw
+semiconductor_hardware	列印	打印	both
+semiconductor_hardware	影印	复印	both
+semiconductor_hardware	影印機	复印机	both
+finance_accounting	損益表	利润表	both
+finance_accounting	淨利	净利润	both
+finance_accounting	淨利率	净利率	both
+finance_accounting	營業利益	营业利润	both
+finance_accounting	營業利益率	营业利润率	both
+finance_accounting	股東權益報酬率	净资产收益率	both
+finance_accounting	資產報酬率	总资产收益率	both
+finance_accounting	本益比	市盈率	both
+finance_accounting	股價淨值比	市净率	both
+finance_accounting	每股盈餘	每股收益	both
+finance_accounting	現金股利	现金分红	both
+finance_accounting	首次公開發行	首次公开募股	both
+finance_accounting	創投	风投	both
+finance_accounting	避險基金	对冲基金	both
+finance_accounting	避險	对冲	both
+finance_accounting	共同基金	公募基金	both
+finance_accounting	指數股票型基金	交易型开放式指数基金	both
+finance_accounting	公債	国债	both
+finance_accounting	可轉換公司債	可转债	both
+finance_accounting	衍生性金融商品	金融衍生品	both
+finance_accounting	選擇權	期权	both
+finance_accounting	信用評等	信用评级	both
+finance_accounting	呆帳	坏账	both
+finance_accounting	逾放比	不良贷款率	both
+finance_accounting	資本適足率	资本充足率	both
+finance_accounting	外匯存底	外汇储备	both
+finance_accounting	加值型營業稅	增值税	both
+finance_accounting	綜合所得稅	个人所得税	both
+finance_accounting	營利事業所得稅	企业所得税	both
+finance_accounting	統一發票	税务发票	both
+finance_accounting	行動支付	移动支付	both
+finance_accounting	數位貨幣	数字货币	both
+finance_accounting	數位金融	数字金融	both
+finance_accounting	洗錢防制	反洗钱	both
+finance_accounting	應收帳款	应收账款	both
+finance_accounting	應付帳款	应付账款	both
+finance_accounting	稽核	审计	both
+finance_accounting	內部稽核	内部审计	both
+law_compliance_hr	智慧財產權	知识产权	both
+law_compliance_hr	著作權	版权	both
+law_compliance_hr	營業秘密	商业秘密	both
+law_compliance_hr	授權合約	许可协议	both
+law_compliance_hr	隱私權政策	隐私政策	both
+law_compliance_hr	個資法	个人信息保护法	both
+law_compliance_hr	個人資料	个人信息	both
+law_compliance_hr	資訊揭露	信息披露	both
+law_compliance_hr	法遵	合规	both
+law_compliance_hr	假扣押	财产保全	both
+law_compliance_hr	假處分	行为保全	both
+law_compliance_hr	罰鍰	罚款	both
+law_compliance_hr	勞基法	劳动法	both
+law_compliance_hr	特休	年假	both
+law_compliance_hr	資遣	裁员	both
+law_compliance_hr	資遣費	经济补偿金	both
+law_compliance_hr	育嬰留職停薪	育儿假	both
+law_compliance_hr	勞保	社保	both
+law_compliance_hr	健保	医保	both
+law_compliance_hr	職災	工伤	both
+law_compliance_hr	職業安全衛生	职业健康安全	both
+law_compliance_hr	競業禁止	竞业限制	both
+law_compliance_hr	本薪	基本工资	both
+law_compliance_hr	年終獎金	年终奖	both
+law_compliance_hr	契約	合同	both
+law_compliance_hr	合約	合同	tw2s
+medical_biotech	加護病房	重症监护室	both
+medical_biotech	護理師	护士	both
+medical_biotech	醫檢師	检验师	both
+medical_biotech	放射師	放射技师	both
+medical_biotech	物理治療師	康复治疗师	both
+medical_biotech	復健	康复	both
+medical_biotech	復健科	康复科	both
+medical_biotech	電腦斷層掃描	计算机断层扫描	both
+medical_biotech	磁振造影	核磁共振	both
+medical_biotech	超音波	超声波	both
+medical_biotech	正子斷層造影	正电子发射断层扫描	both
+medical_biotech	內視鏡	内窥镜	both
+medical_biotech	切片檢查	活检	both
+medical_biotech	處方箋	处方单	both
+medical_biotech	學名藥	仿制药	both
+medical_biotech	原廠藥	原研药	both
+medical_biotech	思覺失調症	精神分裂症	both
+medical_biotech	憂鬱症	抑郁症	both
+medical_biotech	躁鬱症	双相情感障碍	both
+medical_biotech	過動症	多动症	both
+medical_biotech	阿茲海默症	阿尔茨海默病	both
+medical_biotech	帕金森氏症	帕金森病	both
+medical_biotech	愛滋病	艾滋病	both
+medical_biotech	中風	卒中	both
+medical_biotech	腦中風	脑卒中	both
+medical_biotech	心肌梗塞	心肌梗死	both
+medical_biotech	基因定序	基因测序	both
+medical_biotech	標靶治療	靶向治疗	both
+medical_biotech	癌症篩檢	癌症筛查	both
+medical_biotech	篩檢	筛查	both
+medical_biotech	快篩	快速检测	both
+medical_biotech	施打疫苗	接种疫苗	both
+medical_biotech	生技	生物技术	tw2s
+medical_biotech	點滴	输液	both
+medical_biotech	開刀	做手术	tw2s
+manufacturing_supply_chain	智慧製造	智能制造	both
+manufacturing_supply_chain	數位分身	数字孪生	both
+manufacturing_supply_chain	數位轉型	数字化转型	both
+manufacturing_supply_chain	數位化	数字化	both
+manufacturing_supply_chain	數位經濟	数字经济	both
+manufacturing_supply_chain	數位落差	数字鸿沟	both
+manufacturing_supply_chain	數位訊號	数字信号	both
+manufacturing_supply_chain	數位內容	数字内容	both
+manufacturing_supply_chain	數位行銷	数字营销	both
+manufacturing_supply_chain	品質	质量	both
+manufacturing_supply_chain	品質管理	质量管理	both
+manufacturing_supply_chain	品質保證	质量保证	both
+manufacturing_supply_chain	品質管制	质量控制	both
+manufacturing_supply_chain	統計製程管制	统计过程控制	both
+manufacturing_supply_chain	製程	工艺	both
+manufacturing_supply_chain	良率	良品率	both
+manufacturing_supply_chain	重工	返工	both
+manufacturing_supply_chain	精實生產	精益生产	both
+manufacturing_supply_chain	及時生產	准时制生产	both
+manufacturing_supply_chain	六標準差	六西格玛	both
+manufacturing_supply_chain	貨櫃	集装箱	both
+manufacturing_supply_chain	堆高機	叉车	both
+manufacturing_supply_chain	條碼	条形码	both
+manufacturing_supply_chain	二維條碼	二维码	both
+manufacturing_supply_chain	最後一哩路	最后一公里	both
+manufacturing_supply_chain	前置時間	交货周期	both
+manufacturing_supply_chain	進料檢驗	来料检验	both
+manufacturing_supply_chain	標準作業程序	标准操作规程	both
+manufacturing_supply_chain	可程式邏輯控制器	可编程逻辑控制器	both
+media_design_marketing	使用者介面	用户界面	both
+media_design_marketing	使用者體驗	用户体验	both
+media_design_marketing	互動設計	交互设计	both
+media_design_marketing	解析度	分辨率	both
+media_design_marketing	向量圖	矢量图	both
+media_design_marketing	點陣圖	位图	both
+media_design_marketing	浮水印	水印	both
+media_design_marketing	影格率	帧率	both
+media_design_marketing	位元率	码率	both
+media_design_marketing	串流媒體	流媒体	both
+media_design_marketing	高畫質	高清	both
+media_design_marketing	超高畫質	超高清	both
+media_design_marketing	影片	视频	both
+media_design_marketing	短影音	短视频	both
+media_design_marketing	音訊	音频	both
+media_design_marketing	螢幕錄影	录屏	both
+media_design_marketing	螢幕截圖	截屏	both
+media_design_marketing	部落格	博客	both
+media_design_marketing	貼文	帖子	both
+media_design_marketing	簡訊	短信	both
+media_design_marketing	社群媒體	社交媒体	both
+media_design_marketing	社群網路	社交网络	both
+media_design_marketing	行銷	营销	both
+media_design_marketing	轉換率	转化率	both
+media_design_marketing	使用者畫像	用户画像	both
+media_design_marketing	試算表	电子表格	both
+media_design_marketing	簡報	演示文稿	both
+media_design_marketing	投影片	幻灯片	both
+media_design_marketing	字型	字体	both
+media_design_marketing	搜尋引擎最佳化	搜索引擎优化	both
+academic_science	機率	概率	both
+academic_science	機率論	概率论	both
+academic_science	常態分佈	正态分布	both
+academic_science	變異數	方差	both
+academic_science	共變異數	协方差	both
+academic_science	信賴區間	置信区间	both
+academic_science	顯著水準	显著性水平	both
+academic_science	隨機變數	随机变量	both
+academic_science	線性迴歸	线性回归	both
+academic_science	邏輯迴歸	逻辑回归	both
+academic_science	馬可夫鏈	马尔可夫链	both
+academic_science	貝氏定理	贝叶斯定理	both
+academic_science	蒙地卡羅模擬	蒙特卡洛模拟	both
+academic_science	賽局理論	博弈论	tw2s
+academic_science	凸最佳化	凸优化	both
+academic_science	貪婪演算法	贪心算法	both
+academic_science	量子運算	量子计算	both
+academic_science	同儕審查	同行评审	both
+academic_science	文獻回顧	文献综述	both
+academic_science	再生能源	可再生能源	both
+academic_science	太陽能發電	光伏发电	both
+academic_science	電動車	新能源汽车	tw2s
+academic_science	自駕車	自动驾驶汽车	both
+academic_science	全球暖化	全球变暖	both
+academic_science	奈米科技	纳米技术	both
+academic_science	奈米材料	纳米材料	both
+geo_daily_transport	捷運	地铁	both
+geo_daily_transport	公車	公交车	both
+geo_daily_transport	計程車	出租车	both
+geo_daily_transport	腳踏車	自行车	both
+geo_daily_transport	機車	摩托车	both
+geo_daily_transport	悠遊卡	公交卡	both
+geo_daily_transport	超商	便利店	both
+geo_daily_transport	便當	盒饭	both
+geo_daily_transport	飯店	酒店	both
+geo_daily_transport	泡麵	方便面	both
+geo_daily_transport	鳳梨	菠萝	both
+geo_daily_transport	馬鈴薯	土豆	both
+geo_daily_transport	番茄	西红柿	both
+geo_daily_transport	花椰菜	西兰花	both
+geo_daily_transport	優格	酸奶	both
+geo_daily_transport	起司	奶酪	both
+geo_daily_transport	奶油	黄油	both
+geo_daily_transport	可頌	牛角包	both
+geo_daily_transport	冰淇淋	冰激凌	both
+geo_daily_transport	紐西蘭	新西兰	both
+geo_daily_transport	澳洲	澳大利亚	both
+geo_daily_transport	義大利	意大利	both
+geo_daily_transport	沙烏地阿拉伯	沙特阿拉伯	both
+geo_daily_transport	衣索比亞	埃塞俄比亚	both
+geo_daily_transport	肯亞	肯尼亚	both
+geo_daily_transport	奈及利亞	尼日利亚	both
+geo_daily_transport	哥斯大黎加	哥斯达黎加	both
+geo_daily_transport	雪梨	悉尼	both
+geo_daily_transport	休士頓	休斯敦	both
+geo_daily_transport	巴塞隆納	巴塞罗那	both
+geo_daily_transport	杜拜	迪拜	both
+geo_daily_transport	約翰尼斯堡	约翰内斯堡	both
+geo_daily_transport	利雅德	利雅得	both
+historical_transliterations	強健性	鲁棒性	both
+historical_transliterations	強健	鲁棒	s2tw
+historical_transliterations	通訊端	套接字	both
+historical_transliterations	控制代碼	句柄	both
+historical_transliterations	掛鉤	钩子	both
+historical_transliterations	預設	缺省	s2tw
+historical_transliterations	預設值	缺省值	s2tw
+historical_transliterations	單純貝氏	朴素贝叶斯	both
+historical_transliterations	複製	拷贝	s2tw
+historical_transliterations	延遲載入	懒加载	both
+historical_transliterations	預先載入	预加载	both
+historical_transliterations	載入	加载	both
+historical_transliterations	取樣	采样	both
+historical_transliterations	過取樣	过采样	both
+historical_transliterations	欠取樣	欠采样	both
+historical_transliterations	重取樣	重采样	both
+historical_transliterations	遮罩	掩码	both
+historical_transliterations	子網路遮罩	子网掩码	both
+historical_transliterations	位元遮罩	位掩码	both
+historical_transliterations	暫存器	寄存器	both
+historical_transliterations	號誌	信号量	both
+historical_transliterations	建構函式	构造函数	both
+historical_transliterations	解構函式	析构函数	both
+historical_transliterations	虛擬函式	虚函数	both
+historical_transliterations	內嵌函式	内联函数	both
+historical_transliterations	多載	重载	both
+historical_transliterations	覆寫	重写	both
+historical_transliterations	基底類別	基类	both
+historical_transliterations	衍生類別	派生类	both
+historical_transliterations	列舉	枚举	both
+historical_transliterations	剪貼簿	剪贴板	both
+historical_transliterations	資源回收筒	回收站	both
+historical_transliterations	工作管理員	任务管理器	both
+historical_transliterations	控制台	控制面板	both
+historical_transliterations	登錄檔	注册表	both
+historical_transliterations	選單	菜单	both
+historical_transliterations	選單列	菜单栏	both
+historical_transliterations	工具列	工具栏	both
+historical_transliterations	狀態列	状态栏	both
+historical_transliterations	導覽列	导航栏	both
+historical_transliterations	彈出視窗	弹窗	both
+historical_transliterations	對話方塊	对话框	both
+historical_transliterations	核取方塊	复选框	both
+historical_transliterations	選項按鈕	单选框	both
+historical_transliterations	下拉式選單	下拉框	both
+historical_transliterations	捲軸	滚动条	both
+historical_transliterations	進度列	进度条	both
+historical_transliterations	索引標籤	选项卡	both
+historical_transliterations	分頁	标签页	both
+historical_transliterations	快速鍵	快捷键	both
+historical_transliterations	隨插即用	即插即用	both
+historical_transliterations	封包擷取	抓包	both
+historical_transliterations	封包遺失	丢包	both
+historical_transliterations	漸進式發布	灰度发布	both
+historical_transliterations	當機	宕机	both
+historical_transliterations	當機	死机	s2tw
+historical_transliterations	雜訊	噪声	both
+historical_transliterations	訊雜比	信噪比	both
+historical_transliterations	堆疊溢位	堆栈溢出	both
+historical_transliterations	緩衝區溢位	缓冲区溢出	both
+historical_transliterations	整數溢位	整数溢出	both
+historical_transliterations	斷詞器	分词器	both
+historical_transliterations	事件追蹤	埋点	both
+historical_transliterations	授權驗證	鉴权	both
+historical_transliterations	遮色片	蒙版	both
+historical_transliterations	游標	光标	both
+historical_transliterations	登入	登录	both
+historical_transliterations	重新整理	刷新	both
+historical_transliterations	貼上	粘贴	both
+historical_transliterations	首頁	主页	both
+historical_transliterations	上下文視窗	上下文窗口	both
+historical_transliterations	視窗管理員	窗口管理器	both
+historical_transliterations	程式設計典範	编程范式	both
+historical_transliterations	正規化	归一化	s2tw
+historical_transliterations	檢查碼	校验和	both
+historical_transliterations	斷路器	熔断器	both
+historical_transliterations	速率限制	限流	both
