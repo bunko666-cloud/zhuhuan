@@ -1,5 +1,7 @@
 # zhuhuan（朱䴉）
 
+<p align="center"><img src="assets/zhuhuan-logo.jpg" width="200" alt="zhuhuan logo" /></p>
+
 ![朱䴉 zhuhuan Hero](assets/zhuhuan-hero.jpg)
 
 Pure-Rust Simplified Chinese tokenizer, zero-OpenCC segmentation-aware Traditional-to-Simplified & Taiwan-to-Mainland converter (Unicode 18.0.0 Unihan + corpus-driven), native PostgreSQL 19 GIN `tsvector`/`tsquery` bridge, and Okapi BM25 / BM25F search engine.
